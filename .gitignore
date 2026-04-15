@@ -1,13 +1,8 @@
-# PyInstaller
+# PyInstaller — artefacts de build (régénérables, trop lourds pour GitHub)
 build/
 dist/
-*.spec
 
 # Python
 __pycache__/
 *.pyc
 *.pyo
-
-# Données (fichier Excel — ne pas versionner)
-*.xlsx
-*.xls
